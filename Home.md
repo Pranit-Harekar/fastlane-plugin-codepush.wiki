@@ -234,4 +234,4 @@ codepush_get_deployment_key(
 
 ## Example
 
-Check out the [example `Fastfile`](examples/ReactNative/fastlane/Fastfile) to see how to use this plugin.
+Check out the [example `Fastfile`](https://github.com/Pranit-Harekar/fastlane-plugin-codepush/blob/master/examples/ReactNative/fastlane/Fastfile) to see how to use this plugin.
